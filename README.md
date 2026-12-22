@@ -1,2 +1,2 @@
-# git-exp10
-CI Automation with GitHub Actions
+# Campus Study Guide
+Purpose: check the project documents automatically.
